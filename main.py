@@ -8,6 +8,9 @@ each token's last digit so odd integers (up to 1,000 digits) are never
 converted. Standard library only, deterministic.
 """
 import os
+import sys
+
+sys.set_int_max_str_digits(0)
 
 
 def solve(data: bytes) -> int:
